@@ -1,0 +1,33 @@
+{
+  "name": "sanguo-lie-tu",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "node scripts/e2e.mjs && node scripts/e2e-llm.mjs && node scripts/e2e-ux.mjs",
+    "e2e:ui": "node scripts/e2e.mjs",
+    "e2e:llm": "node scripts/e2e-llm.mjs",
+    "e2e:ux": "node scripts/e2e-ux.mjs",
+    "e2e:ollama": "node scripts/e2e-ollama.mjs",
+    "e2e:perf": "node scripts/e2e-perf.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
